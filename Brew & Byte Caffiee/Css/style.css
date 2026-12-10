@@ -1,0 +1,76 @@
+
+header {
+    background-color: #3B2922;
+    color: #F5EFE6;
+    text-align: center;
+    
+}
+
+li {
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;  
+}
+li a {
+    color: #F5EFE6;
+}
+
+section#about {
+     background-image: url("../img/hero.png");
+     background-size: cover;
+     background-position: center;
+     color: #E8DCC8;
+     text-align: center;
+}
+
+section#menu {
+    background-color: #F5EFE6;
+    color: #3B2922;
+    text-align: center;
+    width: 100%;
+}
+
+div.menu-item {
+    display: inline-block;
+    width: 300px;
+    padding: 20px;
+    margin: 10px;   
+}
+img{
+    width: 200px;
+}
+
+.workspace {
+    background-image: url(../img/workspace.png);
+    color: #F5EFE6;
+    text-align: center;
+    width: 100%;
+    background-attachment: fixed;
+    height: 100%;
+    background-position: center;
+}
+
+.rulesandreviews {
+    background-color: #F5EFE6;
+    color: #3B2922;
+    text-align: center;
+}
+
+div.rules ,div.reviews{
+    display: inline-block;
+    background-color: #3B2922;
+    color: #F5EFE6;
+    max-width: 300px;
+    height: 200px;
+    padding: 20px;
+    margin: 10px;   
+    overflow-y: auto;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #490712;
+    color: #F5EFE6;
+    text-align: center;
+    padding: 10px;
+}
